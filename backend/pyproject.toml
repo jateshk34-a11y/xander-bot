@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "chromadb>=1.5.9",
+    "chroma-hnswlib>=0.7.6; sys_platform == 'win32'",
     "fastapi[standard]>=0.162.2",
     "langchain-core>=1.7.7",
     "langchain-openai>=1.7.4",
