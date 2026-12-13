@@ -1,0 +1,10 @@
+Xander Restaurant is a demo restaurant. All menu prices below are in Pakistani rupees (PKR).
+
+Menu:
+- Zinger Burger: PKR 850.
+- Chicken Biryani: PKR 450.
+- Club Sandwich: PKR 700.
+
+Today's demo offer: Buy 2 Zinger Burgers and get 1 Club Sandwich.
+
+Order support uses these synthetic demo order IDs: OR-1045, OR-1046, and OR-1047. They are sample IDs for the application demo, not real customer orders. To record a complaint, the chatbot asks the customer for their name, phone number, order ID, and complaint details.
